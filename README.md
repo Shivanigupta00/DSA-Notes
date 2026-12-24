@@ -74,6 +74,7 @@ For every problem, I aim to maintain consistency by following a structured break
 | [0070-climbing-stairs](https://github.com/Shivanigupta00/DSA-Notes/tree/master/0070-climbing-stairs) |
 | [0189-rotate-array](https://github.com/Shivanigupta00/DSA-Notes/tree/master/0189-rotate-array) |
 | [0268-missing-number](https://github.com/Shivanigupta00/DSA-Notes/tree/master/0268-missing-number) |
+| [0319-bulb-switcher](https://github.com/Shivanigupta00/DSA-Notes/tree/master/0319-bulb-switcher) |
 | [1248-count-number-of-nice-subarrays](https://github.com/Shivanigupta00/DSA-Notes/tree/master/1248-count-number-of-nice-subarrays) |
 | [2409-count-days-spent-together](https://github.com/Shivanigupta00/DSA-Notes/tree/master/2409-count-days-spent-together) |
 | [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/Shivanigupta00/DSA-Notes/tree/master/3550-smallest-index-with-digit-sum-equal-to-index) |
@@ -380,4 +381,8 @@ For every problem, I aim to maintain consistency by following a structured break
 | [0627-swap-sex-of-employees](https://github.com/Shivanigupta00/DSA-Notes/tree/master/0627-swap-sex-of-employees) |
 | [1204-last-person-to-fit-in-the-bus](https://github.com/Shivanigupta00/DSA-Notes/tree/master/1204-last-person-to-fit-in-the-bus) |
 | [1517-find-users-with-valid-e-mails](https://github.com/Shivanigupta00/DSA-Notes/tree/master/1517-find-users-with-valid-e-mails) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/Shivanigupta00/DSA-Notes/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->

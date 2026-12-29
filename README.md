@@ -381,6 +381,7 @@ For every problem, I aim to maintain consistency by following a structured break
 |  |
 | ------- |
 | [0182-duplicate-emails](https://github.com/Shivanigupta00/DSA-Notes/tree/master/0182-duplicate-emails) |
+| [0602-friend-requests-ii-who-has-the-most-friends](https://github.com/Shivanigupta00/DSA-Notes/tree/master/0602-friend-requests-ii-who-has-the-most-friends) |
 | [0627-swap-sex-of-employees](https://github.com/Shivanigupta00/DSA-Notes/tree/master/0627-swap-sex-of-employees) |
 | [1204-last-person-to-fit-in-the-bus](https://github.com/Shivanigupta00/DSA-Notes/tree/master/1204-last-person-to-fit-in-the-bus) |
 | [1517-find-users-with-valid-e-mails](https://github.com/Shivanigupta00/DSA-Notes/tree/master/1517-find-users-with-valid-e-mails) |
